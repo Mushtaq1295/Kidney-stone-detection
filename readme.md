@@ -1,3 +1,11 @@
+<img width="1916" height="1054" alt="image" src="https://github.com/user-attachments/assets/00e4355d-01fe-4688-b39f-6f3586e4def4" />
+
+<img width="1916" height="1055" alt="image" src="https://github.com/user-attachments/assets/abdac2d8-726a-414b-b056-33d2ea3e60e1" />
+
+
+
+
+
 KidneyStoneDetection_Proposed/
 │
 ├── data/
